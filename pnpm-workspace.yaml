@@ -1,0 +1,7 @@
+packages:
+  - xss/*
+  - csp/*
+  - csrf/*
+
+onlyBuiltDependencies:
+  - esbuild
